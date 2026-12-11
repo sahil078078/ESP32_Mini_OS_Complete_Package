@@ -1,0 +1,12 @@
+Package build: 2026-12-11
+- Uses latest saved ESP32 Mini OS Advanced Dashboard firmware.
+- Moved dashboard HTML/JavaScript into MiniOS_HTML.h to avoid Arduino preprocessor asyncfunction errors.
+- Added Flask PC converter with OpenCV video conversion and bundled ffmpeg via imageio-ffmpeg.
+- Added Windows dependency installer and converter launcher batch files.
+- Preserved ESP32 pins and existing features; relay and voice assistant remain disabled/excluded.
+
+
+2026-12-11 — Playback and I2S lifecycle fix
+- Explicitly stop AudioOutputI2S before deletion to release the ESP-IDF I2S driver.
+- Long press in Movies now plays selected movie; while playing it stops the movie.
+- Added VID payload length validation and short-frame diagnostics.
